@@ -1,0 +1,29 @@
+with open('example1.txt', 'w') as file:
+    file.write('''    Жизнь — это удивительное путешествие.
+    Каждый день приносит новые возможности и вызовы.
+    Нужно ценить каждый момент и стремиться к мечтам.
+    Успех приходит к тем, кто не боится трудностей.
+    Делайте добро, и мир станет лучше.''')
+
+with open('example1.txt', 'r') as file:
+    lines = file.read()
+
+# Разделить текс на строки
+split_lines = lines.splitlines()
+
+# Количество строк
+num_lines = len(split_lines)
+
+# Количество слов
+num_words = sum(len(line.split()) for line in split_lines)
+
+# Количество символов
+num_chars = sum(len(line) for line in split_lines)
+
+# Вывод результата
+result = (
+    f'Количество строк: {num_lines}\n'
+    f'Количество слов: {num_words}\n'
+    f'Количество символов: {num_chars}\n'
+)
+print(result)

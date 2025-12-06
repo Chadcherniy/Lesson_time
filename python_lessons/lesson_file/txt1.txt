@@ -1,0 +1,17 @@
+count = 0
+with open("example.txt", "r") as file:
+    for line in file:
+        count += 1
+
+with open("example.txt", "r") as file:
+    content = file.read()
+arr = content.split()
+len_arr=len(content.split())
+strings = count
+len_text = len(content)
+
+
+with open("new_file.txt", "w") as file:
+    file.write(f"number of words: {len_arr}\n")
+    file.write(f"number of strings: {strings}\n")
+    file.write(f"number of symbols: {len_text}\n")
